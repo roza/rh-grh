@@ -1,5 +1,7 @@
 # rh-grh — outils et données d'analyse de la preuve Lean de RH/GRH d'Alpöge
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24697873.svg)](https://doi.org/10.5281/zenodo.24697873)
+
 *Tools and data for exploring L. Alpöge's Lean proof of the Riemann hypothesis and of GRH for Dirichlet L-functions, read at the level of declarations: dependency closure, dominator tree, interface graph, instantiated applications. Documentation is in French; an English synthesis is available on the project site.*
 
 Ce dépôt contient les outils et les données du projet de lecture structurelle de la preuve. Les textes sont publiés sur le site :
@@ -34,6 +36,6 @@ Les éléments de tiers gardent leur licence d'origine : les extraits d'énoncé
 
 ## Citer, signaler une erreur
 
-Pour citer ces outils, voir [`CITATION.cff`](CITATION.cff). Les erreurs et propositions de correction se signalent dans les [tickets de ce dépôt](https://github.com/roza/rh-grh/issues).
+Pour citer ces outils, voir [`CITATION.cff`](CITATION.cff) ; archive Zenodo : <https://doi.org/10.5281/zenodo.24697873> (DOI de toutes les versions). Les erreurs et propositions de correction se signalent dans les [tickets de ce dépôt](https://github.com/roza/rh-grh/issues).
 
 Auteur : Gérard Rozsavolgyi, avec Claude (Anthropic) ; relecture : ChatGPT (OpenAI).
