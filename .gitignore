@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Binaire compilé de deps.c
+tools/deps
+
+# Arbre des dominateurs (28 Mo), à télécharger depuis la release
+analysis/decl_domtree.tsv.gz
